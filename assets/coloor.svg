@@ -11,8 +11,8 @@
       .rule { stroke: #3d444d }
     }
     @media (max-width: 290px) {
-      .title { font-size: 27px }
-      .description { font-size: 22px }
+      .title { font-size: 34px }
+      .description { font-size: 28px }
     }
   </style>
 
