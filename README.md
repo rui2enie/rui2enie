@@ -1,5 +1,6 @@
-## What I’m building
+<h2 align="center">Hi, I’m Ruize.</h2>
+<p align="center">I build apps for everyday life and creative work.</p>
 
-[![DailyTails — Track daily routines and care for your pets. Visit dailytails.app](assets/dailytails.png)](https://dailytails.app/)
-
-[![Coloor — Build palettes and try them on real designs. Visit coloor.design](assets/coloor.png)](https://coloor.design/)
+<p align="center">
+  <a href="https://dailytails.app/"><img width="49%" src="assets/dailytails.svg" alt="DailyTails — Daily pet care"></a><a href="https://coloor.design/"><img width="49%" src="assets/coloor.svg" alt="Coloor — Color palettes and tools"></a>
+</p>
